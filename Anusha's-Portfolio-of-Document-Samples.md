@@ -10,11 +10,10 @@ Here is my documentation.
 column 1 | column 2 | column 3 |
 --- | --- | ---
 
-![Portfolio Icon](https://github.com/ayyaranusha/user-assistance-anusha/blob/main/portfolio.jpeg)
 
 <div align="left">
-      <a href="https://https://www.youtube.com/watch?v=cTyGbmXn78w">
-         <img src="portfolio.jpeg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=cTyGbmXn78w">
+         <img src="https://github.com/ayyaranusha/user-assistance-anusha/blob/main/portfolio.jpeg" style="width:100%;">
       </a>
 </div>
 
