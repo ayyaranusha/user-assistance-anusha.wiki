@@ -14,7 +14,7 @@ column 1 | column 2 | column 3 |
 
 <div align="left">
       <a href="https://https://www.youtube.com/watch?v=cTyGbmXn78w">
-         <img src="C:\Users\anush\OneDrive\Desktop" style="width:100%;">
+         <img src="portfolio.jpeg" style="width:100%;">
       </a>
 </div>
 
